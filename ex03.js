@@ -1,0 +1,17 @@
+function estPair(nombre) {
+	if (nombre % 2 === 0) {
+		return true;
+	} else {
+		return false;
+	}
+}
+
+console.log(estPair(4)); // Résultat attendu : true
+console.log(estPair(3)); // Résultat attendu : false
+console.log(estPair(0)); // Résultat attendu : true
+
+/* 
+Les méthodes fonctionnelles telles que 
+/( .map(), .filter(), .reduce(), .find(), .reverse(), .concat(), .forEach(), .some(), .every() )\
+ne sont pas autorisées.
+*/
